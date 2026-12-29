@@ -40,3 +40,5 @@ Release signing is optional: place `keystore.properties` at the root (see `dvija
 - `docs/design-system/DESIGN_SYSTEM.md`: tokens, components and screens.
 - `docs/data/PANCHANGA_AUDIT_2026_27.md`: how the panchanga data was extracted, decoded and cross-checked.
 - `docs/split/brand/`: brand icon source and generator.
+
+Developed by Holagundi Works · [office@hcworks.in](mailto:office@hcworks.in) · Made in Hosapete 🇮🇳
